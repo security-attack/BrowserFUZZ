@@ -66,7 +66,7 @@ Domato rules live in `data/domato/rules/` (copied from [Domato](https://github.c
 ## Build
 
 ```powershell
-git clone <repo-url> BrowserFUZZ
+git clone https://github.com/security-attack/BrowserFUZZ BrowserFUZZ
 cd BrowserFUZZ
 
 $env:VCPKG_ROOT = "C:\path\to\vcpkg"
