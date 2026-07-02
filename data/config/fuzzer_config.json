@@ -1,0 +1,62 @@
+{
+  "browsers": {
+    "chrome": {
+      "enabled": true,
+      "binary_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "args": ["--no-sandbox", "--headless=new", "--disable-gpu"]
+    },
+    "edge": {
+      "enabled": true,
+      "binary_path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "args": ["--no-sandbox", "--headless=new", "--disable-gpu"]
+    },
+    "firefox": {
+      "enabled": true,
+      "binary_path": "C:\\Program Files\\Mozilla Firefox\\firefox.exe",
+      "args": ["-headless", "-new-instance"]
+    }
+  },
+  "fuzzer": {
+    "max_iterations": 1000000,
+    "timeout_ms": 5000,
+    "memory_limit_mb": 2048,
+    "thread_count": 8,
+    "enable_asan": false,
+    "enable_coverage": false
+  },
+  "generators": {
+    "domato_weight": 40,
+    "dom_weight": 25,
+    "js_weight": 20,
+    "css_weight": 10,
+    "input_weight": 5
+  },
+  "domato": {
+    "enabled": true,
+    "prefer_python": true,
+    "mutation_hybrid": true,
+    "mutation_hybrid_probability": 0.25,
+    "root": "data/domato",
+    "rules_dir": "data/domato/rules",
+    "template_path": "data/domato/template.html",
+    "python_command": "python",
+    "main_js_lines": 1000,
+    "event_handler_js_lines": 500
+  },
+  "corpus": {
+    "seed_directory": "data/seeds",
+    "output_directory": "output/corpus",
+    "minimize_interval": 10000
+  },
+  "crashes": {
+    "output_directory": "output/crashes",
+    "auto_triage": true,
+    "auto_minimize": true,
+    "deduplicate": true
+  },
+  "reporting": {
+    "auto_generate": true,
+    "formats": ["markdown", "json"],
+    "msrc_ready": true
+  }
+}

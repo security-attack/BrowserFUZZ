@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>Seed</title></head>
+<body>
+<div id="target" onclick="this.remove()">Click</div>
+<script>
+function trigger() {
+  const el = document.getElementById('target');
+  if (el) el.dispatchEvent(new Event('click'));
+}
+setTimeout(trigger, 100);
+</script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+# Build artifacts
+build/
+out/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+*.cmake.user
+*.vcxproj.user
+*.sln.DotSettings.user
+
+# vcpkg local installs and caches
+vcpkg_installed/
+packages/
+downloads/
+
+# Runtime output
+output/crashes/*
+output/hangs/*
+output/corpus/*
+output/logs/*
+output/reports/*
+!output/crashes/.gitkeep
+!output/corpus/.gitkeep
+
+# Generated samples and minimization output
+fuzz-*.html
+crash_*.html
+minimized.html
+domato_sample.html
+
+# Binaries and debug files
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.obj
+*.exp
+*.iobj
+*.ipdb
+*.lastbuildstate
+*.tlog
+*.recipe
+
+# Keep release binaries if explicitly placed in bin/
+!bin/
+!bin/browserfuzz.exe
+!bin/tests.exe
+
+# IDE and OS noise
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
+
+# Python cache for Domato helper scripts
+__pycache__/
+*.pyc
+
